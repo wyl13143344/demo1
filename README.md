@@ -1,2 +1,2 @@
 # demo1
-Hello word
+print （“Hello world”）
